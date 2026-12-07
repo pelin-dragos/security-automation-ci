@@ -21,13 +21,8 @@ The GRC lab marked all six *resolved*, on its own modified copy of the applicati
 |---|---|---|---|---|---|---|
 | project-1 | database-default-root-password | docker/compose.yml:20 | high | 8.9 Secure configuration of systems and services; 5.17 Handling of passwords, keys and tokens | accepted-risk: Project 1 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed). | pelin-dragos, until 2027-06-01 |
 | project-1 | use-defused-xml-parse | src/toolshop_api_tests/metrics.py:68 | high | 8.28 Secure coding | false-positive-in-context: Project 1 parses the JUnit file its own runner wrote. | pelin-dragos, until 2027-06-01 |
-| project-1 | dependabot-missing-cooldown | .github/dependabot.yml:4 | medium | 5.21 Security of the software supply chain; 8.8 Finding and fixing technical vulnerabilities | real-fix-planned: Project 1 Dependabot configuration without a cooldown; small pull request planned. | - |
-| project-1 | dependabot-missing-cooldown | .github/dependabot.yml:16 | medium | 5.21 Security of the software supply chain; 8.8 Finding and fixing technical vulnerabilities | real-fix-planned: Project 1 Dependabot configuration without a cooldown (second ecosystem entry). | - |
 | project-2 | DS-0002 | docker/ui.Dockerfile:1 | high | 8.9 Secure configuration of systems and services | accepted-risk: Project 2 harness image runs nginx as root; local and throwaway. | pelin-dragos, until 2027-06-01 |
 | project-2 | database-default-root-password | docker/compose.yml:22 | high | 8.9 Secure configuration of systems and services; 5.17 Handling of passwords, keys and tokens | accepted-risk: Project 2 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed). | pelin-dragos, until 2027-06-01 |
-| project-2 | dependabot-missing-cooldown | .github/dependabot.yml:4 | medium | 5.21 Security of the software supply chain; 8.8 Finding and fixing technical vulnerabilities | real-fix-planned: Project 2 Dependabot configuration without a cooldown; small pull request planned. | - |
-| project-2 | dependabot-missing-cooldown | .github/dependabot.yml:18 | medium | 5.21 Security of the software supply chain; 8.8 Finding and fixing technical vulnerabilities | real-fix-planned: Project 2 Dependabot configuration without a cooldown (second ecosystem entry). | - |
-| project-2 | npm-missing-minimum-release-age | .npmrc:1 | medium | 5.21 Security of the software supply chain; 8.8 Finding and fixing technical vulnerabilities | real-fix-planned: Project 2 .npmrc has no minimum release age for new packages; same pull request. | - |
 | project-2 | DS-0026 | docker/ui.Dockerfile:1 | low | 8.9 Secure configuration of systems and services | no decision needed (below the warning level) | - |
 | project-3 | DS-0002 | docker/ui.Dockerfile:1 | high | 8.9 Secure configuration of systems and services | accepted-risk: Project 3 copy of the same harness image. | pelin-dragos, until 2027-06-01 |
 | project-3 | database-default-root-password | docker/compose.yml:23 | high | 8.9 Secure configuration of systems and services; 5.17 Handling of passwords, keys and tokens | accepted-risk: Project 3 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed). | pelin-dragos, until 2027-06-01 |
@@ -66,5 +61,5 @@ Scenarios with no automated evidence at all (they need behaviour tests, as in pr
 
 ## 5. Gate state when this register was generated
 
-Blocking: 0; warnings: 5; suppressed: 6.
+Blocking: 0; warnings: 0; suppressed: 6.
 

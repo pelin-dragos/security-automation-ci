@@ -1,5 +1,5 @@
 # Triage decisions. A verdict is a judgement about one finding, with the reason in `note`.
-# Verdicts: real-fix-planned | accepted-risk | false-positive-in-context.
+# Verdicts: real-fix-planned | fixed | accepted-risk | false-positive-in-context.
 # The last two must also have a suppression (policy/suppressions.toml): the suppression is what
 # the gate reads, this file is what the register and the metrics read.
 
@@ -20,28 +20,28 @@ note = "Project 1 parses the JUnit file its own runner wrote."
 
 [[triage]]
 fingerprint = "c00b8aaf68a9d7a8"
-verdict = "real-fix-planned"
-note = "Project 1 Dependabot configuration without a cooldown; small pull request planned."
+verdict = "fixed"
+note = "Project 1 Dependabot configuration had no cooldown; fixed in pelin-dragos/api-test-automation-pytest#5."
 
 [[triage]]
 fingerprint = "eca83ebd3430979d"
-verdict = "real-fix-planned"
-note = "Project 1 Dependabot configuration without a cooldown (second ecosystem entry)."
+verdict = "fixed"
+note = "Project 1 Dependabot configuration had no cooldown (second ecosystem entry); fixed in pelin-dragos/api-test-automation-pytest#5."
 
 [[triage]]
 fingerprint = "331927ae7dd697af"
-verdict = "real-fix-planned"
-note = "Project 2 Dependabot configuration without a cooldown; small pull request planned."
+verdict = "fixed"
+note = "Project 2 Dependabot configuration had no cooldown; fixed in pelin-dragos/ui-e2e-playwright#7."
 
 [[triage]]
 fingerprint = "ffb505a115686f2b"
-verdict = "real-fix-planned"
-note = "Project 2 Dependabot configuration without a cooldown (second ecosystem entry)."
+verdict = "fixed"
+note = "Project 2 Dependabot configuration had no cooldown (second ecosystem entry); fixed in pelin-dragos/ui-e2e-playwright#7."
 
 [[triage]]
 fingerprint = "c1413800e840f522"
-verdict = "real-fix-planned"
-note = "Project 2 .npmrc has no minimum release age for new packages; same pull request."
+verdict = "fixed"
+note = "Project 2 .npmrc had no minimum release age for new packages; fixed in pelin-dragos/ui-e2e-playwright#7 (enforced by npm 11.10 or newer)."
 
 [[triage]]
 fingerprint = "48c4678cb128c0ac"

@@ -37,7 +37,7 @@ Answer one question on every change: **did this make things worse?** and keep an
 
 ## Triage
 
-Verdicts are `accepted-risk`, `false-positive-in-context` or `real-fix-planned`, recorded in `register/triage.toml`. The first two need a matching suppression. Own-code findings are triaged one by one; the application's are classified by class and baselined.
+Verdicts are `accepted-risk`, `false-positive-in-context`, `real-fix-planned` or `fixed`, recorded in `register/triage.toml`. The first two need a matching suppression. A `fixed` decision stays on record after the scan stops reporting the finding, so the false-positive share does not rise just because real problems were repaired. Own-code findings are triaged one by one; the application's are classified by class and baselined.
 
 ## Known limits
 

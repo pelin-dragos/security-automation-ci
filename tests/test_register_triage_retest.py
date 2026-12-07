@@ -144,6 +144,11 @@ def test_false_positive_share() -> None:
     assert false_positive_share([]) == 0.0
     decisions = [Decision("a", "false-positive-in-context", ""), Decision("b", "accepted-risk", "")]
     assert false_positive_share(decisions) == 0.5
+    # A repaired finding was a real one: it stays in the denominator.
+    assert (
+        false_positive_share([*decisions, Decision("c", "fixed", ""), Decision("d", "fixed", "")])
+        == 0.25
+    )
 
 
 # --- retest ---------------------------------------------------------------------------------------
