@@ -177,3 +177,8 @@ def test_recorded_trivy_database_lists_each_distinct_date(tmp_path: Path) -> Non
         (tmp_path / name).mkdir()
         (tmp_path / name / "trivy-db.txt").write_text(day, encoding="utf-8")
     assert publish.recorded_trivy_database(tmp_path) == "2026-12-05, 2026-12-06"
+
+
+def test_redact_makes_paths_relative_to_the_repository() -> None:
+    raw = {"runs": [{"results": [{"uri": "/src/.github/ci.yml"}]}]}
+    assert redact(raw, "t/x")["runs"][0]["results"][0]["uri"] == ".github/ci.yml"

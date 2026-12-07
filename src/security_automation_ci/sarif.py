@@ -72,6 +72,9 @@ def fingerprint(tool: str, rule_id: str, target: str, path: str, evidence: str) 
 _FIXED = re.compile(r"^Fixed Version:[ \t]*(\S.*)$", re.MULTILINE)
 
 
+_PACKAGE = re.compile(r"^(?:Package|Installed Version):.*$", re.MULTILINE)
+
+
 def kind_of(tool: str, rule_id: str, message: str) -> Kind:
     """Which sort of finding this is. Trivy puts vulnerabilities, misconfigurations and secrets
     in one SARIF file with no explicit marker, so its message text decides."""
@@ -105,6 +108,10 @@ def parse_sarif(
             message = result["message"]["text"]
             kind = kind_of(tool, rule_id, message)
             fix = bool(_FIXED.search(message)) if kind is Kind.DEPENDENCY else None
+            if kind is Kind.DEPENDENCY:
+                # Only the package and its version identify the finding. The rest of the message
+                # is not stable: Trivy lists the fixed versions in a different order on every run.
+                snippet = " ".join(_PACKAGE.findall(message))
             identity = fingerprint(tool, rule_id, target, path, snippet)
             if kind is Kind.DAST:
                 # A dynamic scan reports one instance per URL it happened to visit, and which URLs

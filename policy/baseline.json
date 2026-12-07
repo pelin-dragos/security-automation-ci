@@ -40,7 +40,7 @@
   "path": "database/factories/UserFactory.php"
  },
  {
-  "fingerprint": "a1ed4b5b76f40da6",
+  "fingerprint": "999e765281f7257e",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2025-45769",
@@ -48,7 +48,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "e9a431bfab7a89de",
+  "fingerprint": "a05ff9e431b43749",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-102279",
@@ -56,7 +56,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "16de2d1005a4a03b",
+  "fingerprint": "4a059b5adc6e0d07",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-102601",
@@ -64,7 +64,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "0a1add66ab2f1cb9",
+  "fingerprint": "01e731e6f521633d",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-108082",
@@ -72,7 +72,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "3a5d769e8c2132bf",
+  "fingerprint": "d8181dc59b427815",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-109413",
@@ -80,7 +80,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "2ba244ebe343ea5c",
+  "fingerprint": "21949afc048a8738",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-114509",
@@ -88,7 +88,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "072ae44831dba595",
+  "fingerprint": "6eee4223e0f0548d",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-118516",
@@ -96,7 +96,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "4eecfa6e22d0b242",
+  "fingerprint": "e16e6a0e6c48d9bd",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-123339",
@@ -104,7 +104,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "761ae15ea7037e30",
+  "fingerprint": "395d87b279c59cc4",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-128083",
@@ -112,7 +112,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "878d79f37ab0a682",
+  "fingerprint": "cff18c0c2c727549",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142610",
@@ -120,7 +120,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "13adc86f27cafe2d",
+  "fingerprint": "aedde2bcc0adc91c",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142611",
@@ -128,7 +128,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "669cdc2c2321c978",
+  "fingerprint": "5a73e638d36f1ef4",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142612",
@@ -136,7 +136,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "4a61eb2ede3c383b",
+  "fingerprint": "56df48b8d64e7bda",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142622",
@@ -144,7 +144,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "2e79683c6c04f026",
+  "fingerprint": "2c0b49a10c05e544",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142623",
@@ -152,7 +152,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "60fb721e05da563a",
+  "fingerprint": "fd6a0e35532bc3f0",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142624",
@@ -160,7 +160,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "57d1a9c090007bfd",
+  "fingerprint": "56c0f2e7bd4d14a4",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142625",
@@ -168,7 +168,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "7dbe2d7ac9ab15cd",
+  "fingerprint": "a8c21053ce1263d3",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142626",
@@ -176,7 +176,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "a2a64d2053f8ce24",
+  "fingerprint": "798af8a5559ee066",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142634",
@@ -184,7 +184,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "7c77d35758f563d5",
+  "fingerprint": "2a3262cfe84a718b",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142635",
@@ -192,7 +192,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "238f84e64c4efa72",
+  "fingerprint": "fa7ea60d8652bf6e",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142636",
@@ -200,7 +200,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "7755fc0150d90e6c",
+  "fingerprint": "eaf0c90380416a4e",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142637",
@@ -208,7 +208,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "3a8f9c5e1c37a4bf",
+  "fingerprint": "4e9a1d27d58d4c14",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142638",
@@ -216,7 +216,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "710699f106019d56",
+  "fingerprint": "73f8a87a7ba941cd",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142641",
@@ -224,7 +224,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "896c9d91d6f62d4b",
+  "fingerprint": "42266def16610772",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142642",
@@ -232,7 +232,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "cf37a466af88afd3",
+  "fingerprint": "4e95ea06547400a1",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142643",
@@ -240,7 +240,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "807dacc5c1e373e0",
+  "fingerprint": "7aa371fd805c8e7a",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142644",
@@ -248,7 +248,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "33cec186f548e56f",
+  "fingerprint": "ee2bd41165389555",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142645",
@@ -256,7 +256,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "c5dd6a7e3be14cc6",
+  "fingerprint": "3596d46cb4788e12",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142647",
@@ -264,7 +264,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "f3e37ad61300f8aa",
+  "fingerprint": "41eed8ed8a212cd1",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142648",
@@ -272,7 +272,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "5e83bc28e8b882ca",
+  "fingerprint": "73e8344932fe160f",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142649",
@@ -280,7 +280,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "bf16f9ad93d662d9",
+  "fingerprint": "36affa83b930cc16",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-142650",
@@ -288,7 +288,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "6ece9fd2700b4c60",
+  "fingerprint": "dad4641c2e1f9cf0",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-24739",
@@ -296,7 +296,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "edf3d60fe7127243",
+  "fingerprint": "f03cf7cc60509ea2",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-25129",
@@ -304,7 +304,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "4e70e5a0f32e9a87",
+  "fingerprint": "05ce60823e8b01d5",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-30838",
@@ -312,7 +312,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "9f469ed6d4b911bd",
+  "fingerprint": "46e372f0b9719091",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-32935",
@@ -320,7 +320,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "5bb0513e8f8ffc39",
+  "fingerprint": "1dc2268469f7a944",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-33347",
@@ -328,7 +328,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "4dcce98fea97ffbd",
+  "fingerprint": "a3a5232f61faf7bd",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-40194",
@@ -336,7 +336,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "fcfcb34400d2c3f8",
+  "fingerprint": "9d2f8be41dda46a8",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-44167",
@@ -344,7 +344,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "0e6802f90b104ab4",
+  "fingerprint": "474edf871a72e32a",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45065",
@@ -352,7 +352,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "b43fda5798b880be",
+  "fingerprint": "81b3b4e613a048c4",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45067",
@@ -360,7 +360,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "98253d9bf4ed4a93",
+  "fingerprint": "21c8eb8c4ab0c19a",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45068",
@@ -368,7 +368,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "6ba0252da25d3afa",
+  "fingerprint": "078f6d1c2dedfb20",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45070",
@@ -376,7 +376,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "24c517559ee9313c",
+  "fingerprint": "0668ad2d885151b0",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45075",
@@ -384,7 +384,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "c043af10d30efe89",
+  "fingerprint": "bba08a1b7bc04929",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45133",
@@ -392,7 +392,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "f0fcd633e4d3d9db",
+  "fingerprint": "86b7115711d55c24",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45304",
@@ -400,7 +400,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "88ded63f88d1ad06",
+  "fingerprint": "5577f9f443d62f0a",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-45305",
@@ -408,7 +408,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "53a647257a9e51dc",
+  "fingerprint": "5ad0e1bd313ddab2",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-46644",
@@ -416,7 +416,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "fc572121ea31b6dd",
+  "fingerprint": "c3b5825195ac6855",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-48736",
@@ -424,7 +424,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "1908af05786ecfa1",
+  "fingerprint": "a43e7ddfb0e8c782",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-48784",
@@ -432,7 +432,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "c724f20ea528b075",
+  "fingerprint": "66ae1c557faa1686",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-48998",
@@ -440,7 +440,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "2cb270ccc74d0eb4",
+  "fingerprint": "623bd3136ef2f12b",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-49214",
@@ -448,7 +448,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "da942efbbec55515",
+  "fingerprint": "fa01e076d6b75963",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55554",
@@ -456,7 +456,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "6ab6999412c302a0",
+  "fingerprint": "e6157c63522da459",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55555",
@@ -464,7 +464,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "287935498ac32000",
+  "fingerprint": "1020a228e1606540",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55568",
@@ -472,7 +472,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "ab287fb1b42314c7",
+  "fingerprint": "8c3611d48cc342e1",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55599",
@@ -480,7 +480,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "707b3b2e885e1bab",
+  "fingerprint": "dc3d68c0b6ddeadc",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55766",
@@ -488,7 +488,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "23f583563e916cc4",
+  "fingerprint": "b7b5e9c73950e1b0",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-55767",
@@ -496,7 +496,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "e8212b1b9163f5e5",
+  "fingerprint": "e5f8a1a2633520be",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-56722",
@@ -504,7 +504,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "1cf546238270fde6",
+  "fingerprint": "cdbec5eda805b192",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-59882",
@@ -512,7 +512,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "91c94852747aa0fc",
+  "fingerprint": "bb0894a5960c24be",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-59883",
@@ -520,7 +520,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "81289c6cceb3f8d6",
+  "fingerprint": "2817b5831880842d",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-59941",
@@ -528,7 +528,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "57d0a54c691b2728",
+  "fingerprint": "cf5e163800d53fe9",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-59942",
@@ -536,7 +536,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "0f625b31085fd4b0",
+  "fingerprint": "4b3f94cd101b2e82",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-59943",
@@ -544,7 +544,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "00725087a9999989",
+  "fingerprint": "14e94393f9a0ae38",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-67339",
@@ -552,7 +552,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "68b595ad1159d2e2",
+  "fingerprint": "7b26d0569d3eebac",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-67353",
@@ -560,7 +560,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "d94055df5a118b88",
+  "fingerprint": "3a6667849d0c1399",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-67354",
@@ -568,7 +568,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "89ca94d1f8a918cd",
+  "fingerprint": "57db082747d018ef",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-67355",
@@ -576,7 +576,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "e821638b0b5437d1",
+  "fingerprint": "c8acde0fe085bbaf",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-69245",
@@ -584,7 +584,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "8717d4f5d8db06e4",
+  "fingerprint": "1f3f659ad21d613e",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-69246",
@@ -592,7 +592,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "7eb15ac0521e2814",
+  "fingerprint": "90c40528046f5f45",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-71478",
@@ -600,7 +600,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "6b0ffa5bfedd8dd9",
+  "fingerprint": "68b4258ec4d429e6",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-71488",
@@ -608,7 +608,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "1eb60cfa8b06f9ee",
+  "fingerprint": "ed88d3a51d8d7310",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-84308",
@@ -616,7 +616,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "811d3e5c8bc258be",
+  "fingerprint": "d053fcb857f3412d",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "CVE-2026-84372",
@@ -624,7 +624,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "dc95dcb8e6383435",
+  "fingerprint": "cbf8d5a5e7d6fb46",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-3q6v-r5mr-hxv8",
@@ -632,7 +632,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "64eb2e60a6a26a71",
+  "fingerprint": "f077969beac418ae",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-5vg9-5847-vvmq",
@@ -640,7 +640,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "0f27dd4f3952dcac",
+  "fingerprint": "1cf8e4c14a30d686",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-8rr7-cvq3-gmfh",
@@ -648,7 +648,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "5edc5158027306e5",
+  "fingerprint": "b3e7c532453786fd",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-97jj-33gv-5xf9",
@@ -656,7 +656,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "f8bea22f9503dffe",
+  "fingerprint": "f5fccd448ac7196b",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-crmm-hgp2-wgrp",
@@ -664,7 +664,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "9fd777620df89237",
+  "fingerprint": "f0c2fa4bf1a6d53f",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-f8fg-pg57-v4j8",
@@ -672,7 +672,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "24140ab4aeb4909b",
+  "fingerprint": "2fec417b668ca7e0",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-g2gp-3wwq-f4ph",
@@ -680,7 +680,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "629e028155b82c14",
+  "fingerprint": "b7e700f85688ac65",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-j8pm-gj4c-rq4x",
@@ -688,7 +688,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "4c943762edc9324f",
+  "fingerprint": "f970d739141b5f1f",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-jfm3-95jq-q3rf",
@@ -696,7 +696,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "d8b813f261b23603",
+  "fingerprint": "c5d8f4bb3461f308",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-jjv6-8j6v-6j52",
@@ -704,7 +704,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "5eac2ac1a0adeba5",
+  "fingerprint": "a0bfff036051579c",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-mh25-x5hq-wrqp",
@@ -712,7 +712,7 @@
   "path": "composer.lock"
  },
  {
-  "fingerprint": "c61feeec5dfcbf59",
+  "fingerprint": "203890102ecc089f",
   "target": "sut-api",
   "tool": "trivy",
   "rule_id": "GHSA-mj63-m3rc-8ppr",
@@ -808,7 +808,7 @@
   "path": "src/app/account/messages/messages.component.ts"
  },
  {
-  "fingerprint": "94349dd972b8b0f6",
+  "fingerprint": "3bddaaa6421b8f0f",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-13465",
@@ -816,7 +816,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c581c2b1cdf72998",
+  "fingerprint": "aa9b9bd0561a2542",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-5889",
@@ -824,7 +824,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "ccdc132c1513b836",
+  "fingerprint": "17073881e22b6728",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-64718",
@@ -832,7 +832,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "8df508c2a92b924f",
+  "fingerprint": "36de2635b08ce928",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-64756",
@@ -840,7 +840,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c07c25acc5ce1cd3",
+  "fingerprint": "97bae4c66ecf03ca",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-66035",
@@ -848,7 +848,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "dac590cb0eead6a6",
+  "fingerprint": "260140ee7c7e3696",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2025-66412",
@@ -856,7 +856,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "64a203cfa2f4c3b4",
+  "fingerprint": "d024aef942a2c581",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-101896",
@@ -864,7 +864,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "f60a2fa6812e7959",
+  "fingerprint": "b8ab699e7fdaa4bf",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-102276",
@@ -872,7 +872,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c704ecf5230b4c66",
+  "fingerprint": "cc7ae462962b834e",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-102277",
@@ -880,7 +880,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "d58871b91171cf61",
+  "fingerprint": "9d76c2795a8bae95",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-102278",
@@ -888,7 +888,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "64267b0f016ba14f",
+  "fingerprint": "80557a12a2e7fa04",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-111752",
@@ -896,7 +896,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "7f350d0de2e50e46",
+  "fingerprint": "418fafb67eef6a1d",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-111753",
@@ -904,7 +904,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "cbdbaaf099555b04",
+  "fingerprint": "93172662e435f23c",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-118764",
@@ -912,7 +912,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "eff71f392e5c3e6f",
+  "fingerprint": "97c464636e104132",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-118773",
@@ -920,7 +920,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "169bef22eb22e938",
+  "fingerprint": "25e3dda8509fad71",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-13149",
@@ -928,7 +928,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "20a1a5d0d79fbc4e",
+  "fingerprint": "80f32068bbc7c74e",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-137197",
@@ -936,7 +936,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "053940c7ac3a68d6",
+  "fingerprint": "adab97d029fa3471",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-137198",
@@ -944,7 +944,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c4fe8e115dceebad",
+  "fingerprint": "f844e1b9822a7277",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-137199",
@@ -952,7 +952,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "717de2cf0a542e16",
+  "fingerprint": "a28a59fdab2e83dd",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-140006",
@@ -960,7 +960,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "8a7c2a8affc177f4",
+  "fingerprint": "0f075434e7b41d6e",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-14257",
@@ -968,7 +968,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "4b0fb975c8e4b221",
+  "fingerprint": "1cedd88667706dd2",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-144291",
@@ -976,7 +976,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "7df2187a2810d908",
+  "fingerprint": "b847247599c44b3c",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-144291",
@@ -984,7 +984,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "0da03263b611873d",
+  "fingerprint": "11e9ec0c55b1c864",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-22610",
@@ -992,7 +992,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "8791251a83aced8f",
+  "fingerprint": "d21644883d959248",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-22610",
@@ -1000,7 +1000,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "5a9bac39be3ff1c8",
+  "fingerprint": "2393513a6cadd8de",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-26996",
@@ -1008,7 +1008,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "67bb40f404a0634e",
+  "fingerprint": "f324fb5e7af83242",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-26996",
@@ -1016,7 +1016,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "8f0d15efbdd77565",
+  "fingerprint": "2bc347fd39cc308f",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-27903",
@@ -1024,7 +1024,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c2b046916542527a",
+  "fingerprint": "f2e219f8297bf18d",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-27903",
@@ -1032,7 +1032,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "6830b4dd0676bd89",
+  "fingerprint": "0b9e3b31b17b2688",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-27904",
@@ -1040,7 +1040,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "b371bcd63de7cb36",
+  "fingerprint": "c8062adf33b3a458",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-27904",
@@ -1048,7 +1048,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "cdd4c36099ec3234",
+  "fingerprint": "72fe9a66f9aa8090",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-27970",
@@ -1056,7 +1056,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "0120227fa543f1f5",
+  "fingerprint": "00510f239c73313b",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-32635",
@@ -1064,7 +1064,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "f883b50be5a02971",
+  "fingerprint": "f9d2097a5dac8757",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-32635",
@@ -1072,7 +1072,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "5e8b7005ff85ce5d",
+  "fingerprint": "6e51eeba3446ead4",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-33750",
@@ -1080,7 +1080,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "2afa1ed38b132c19",
+  "fingerprint": "6464811731194ede",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-4800",
@@ -1088,7 +1088,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "916184803383cbdf",
+  "fingerprint": "b6b56c5826c4b2bf",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-50170",
@@ -1096,7 +1096,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "50e432f8ff177784",
+  "fingerprint": "5d7bab39f727e424",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-50171",
@@ -1104,7 +1104,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "0c805f904bb151e2",
+  "fingerprint": "a9e5d547b30dc7bb",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-50557",
@@ -1112,7 +1112,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "99a80ae1a9b22d32",
+  "fingerprint": "bec4e1044a0123d3",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-50557",
@@ -1120,7 +1120,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "de46b9788f0617a0",
+  "fingerprint": "dd7897542d077f48",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-52725",
@@ -1128,7 +1128,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "ed90a58c27a8f54a",
+  "fingerprint": "ff78aa8b84f01e90",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-53550",
@@ -1136,7 +1136,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "162ba7778569d3b9",
+  "fingerprint": "e3ccc52fbc07f1ad",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-54265",
@@ -1144,7 +1144,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "8b9b2e3838eb0bb8",
+  "fingerprint": "585742e17364ed8e",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-54266",
@@ -1152,7 +1152,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "c9fe142378b7b11d",
+  "fingerprint": "5d81acc0a50ef33c",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-54267",
@@ -1160,7 +1160,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "3b6c2768a67bb4df",
+  "fingerprint": "16cdd08e1fb0f1d8",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-54268",
@@ -1168,7 +1168,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "24ec74d3aa11f78c",
+  "fingerprint": "35a1b1b1185c1640",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-59869",
@@ -1176,7 +1176,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "d201632cdc3fd181",
+  "fingerprint": "3cb99a2af720f19b",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-68945",
@@ -1184,7 +1184,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "046b62f6a1bb8f0f",
+  "fingerprint": "1c9861587d6fbebf",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-69151",
@@ -1192,7 +1192,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "ed90a3f88c0132b1",
+  "fingerprint": "efa35d71ab58fe5a",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-69151",
@@ -1200,7 +1200,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "b2c7440c5132354c",
+  "fingerprint": "e5db5623d5c7bff3",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-69152",
@@ -1208,7 +1208,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "bd8e20869fadf82e",
+  "fingerprint": "bcf959a569d4cd2e",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-84375",
@@ -1216,7 +1216,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "56d768209e7c9c28",
+  "fingerprint": "ce00c771ea578bd7",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-88057",
@@ -1224,7 +1224,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "ae1eacbe0644a0db",
+  "fingerprint": "d1200299d0c916fc",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-88057",
@@ -1232,7 +1232,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "aa0964380b8e0884",
+  "fingerprint": "7e609a3e9050882f",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "CVE-2026-88059",
@@ -1240,7 +1240,7 @@
   "path": "package-lock.json"
  },
  {
-  "fingerprint": "a22202318cecb6ac",
+  "fingerprint": "2cf13fb7b40d0b80",
   "target": "sut-ui",
   "tool": "trivy",
   "rule_id": "GHSA-5p4m-2wfm-xmqj",

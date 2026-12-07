@@ -84,7 +84,11 @@ def _strip(value: Any) -> Any:
         for key, item in value.items():
             if key in ("snippet", "contextRegion"):
                 continue
-            if key == "text" and isinstance(item, str):
+            if key == "uri" and isinstance(item, str):
+                # The folder is mounted at /src in the scanner's container; code scanning needs
+                # the path inside the repository.
+                out[key] = item.removeprefix("/src/")
+            elif key == "text" and isinstance(item, str):
                 out[key] = _clean_message(item)
             else:
                 out[key] = _strip(item)

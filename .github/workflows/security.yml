@@ -250,7 +250,7 @@ jobs:
           name: security-report
       - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
-          sarif_file: reports/public/code-scanning
+          sarif_file: public/code-scanning # the artifact starts below reports/
           category: security-automation-ci
 
   publish-report:
@@ -288,7 +288,7 @@ jobs:
           cd pages
           git rm -rq --ignore-unmatch . > /dev/null
           # The summary only: the SARIF files stay in the workflow artifact.
-          cp ../report/reports/public/index.html index.html
+          cp ../report/public/index.html index.html
           touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

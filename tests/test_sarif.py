@@ -178,3 +178,28 @@ def test_a_dynamic_alert_is_one_finding_per_rule_however_many_urls_it_was_seen_o
     assert len(first) == 1
     assert first[0].fingerprint == again[0].fingerprint
     assert first[0].fingerprint != parse_sarif(other, target="ui")[0].fingerprint
+
+
+def test_dependency_identity_ignores_the_order_of_fixed_versions() -> None:
+    def fingerprint_of(package: str, fixed: str) -> str:
+        message = f"Package: {package}\nInstalled Version: 1.0\nFixed Version: {fixed}"
+        document = {
+            "runs": [
+                {
+                    "tool": {"driver": {"name": "Trivy"}},
+                    "results": [
+                        {
+                            "ruleId": "CVE-1",
+                            "message": {"text": message},
+                            "locations": [
+                                {"physicalLocation": {"artifactLocation": {"uri": "a.lock"}}}
+                            ],
+                        }
+                    ],
+                }
+            ]
+        }
+        return parse_sarif(document, target="t")[0].fingerprint
+
+    assert fingerprint_of("a", "1.1, 2.0") == fingerprint_of("a", "2.0, 1.1")
+    assert fingerprint_of("a", "1.1") != fingerprint_of("b", "1.1")
