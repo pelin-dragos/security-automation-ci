@@ -51,7 +51,7 @@ Requirements: Docker, Git, [uv](https://docs.astral.sh/uv/). Own-code targets `p
 ```bash
 uv sync
 uv run python scripts/toolshop.py fetch   # clone Toolshop 2.0 at the pinned commit
-uv run python scripts/scan.py             # static scans of every target (about 16 minutes locally)
+uv run python scripts/scan.py             # static scans of every target (about 16 minutes on a laptop, 1 minute in CI)
 uv run python scripts/gate.py             # apply the policy; exit code 1 when something blocks
 ```
 
