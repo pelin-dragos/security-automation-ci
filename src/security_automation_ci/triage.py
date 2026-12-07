@@ -7,7 +7,8 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
-VERDICTS = ("real-fix-planned", "accepted-risk", "false-positive-in-context")
+# "fixed" keeps a finding that was real in the numbers after the scan stops reporting it.
+VERDICTS = ("real-fix-planned", "fixed", "accepted-risk", "false-positive-in-context")
 NEEDS_SUPPRESSION = frozenset({"accepted-risk", "false-positive-in-context"})
 
 
