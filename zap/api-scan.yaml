@@ -1,0 +1,83 @@
+# ZAP automation plan: authenticated active scan of the Toolshop API, from its OpenAPI document.
+#
+# Runs inside the compose network, so the only host it can name is `web`; the document's own
+# `servers` list (which contains the real deployed demo) is never used as a target.
+# Credentials come from the environment (the seeded administrator of the local, throwaway stack).
+env:
+  contexts:
+    - name: toolshop-api
+      urls: ["http://web"]
+      includePaths: ["http://web/.*"]
+      # Not attacked: routes that end the session or change the credentials the scan itself relies
+      # on (a scan that locks or re-passwords its own user stops being authenticated). They are
+      # covered by project 1's session and password suites. `/refresh` wipes the database.
+      excludePaths:
+        - "http://web/users/login.*"
+        - "http://web/users/logout.*"
+        - "http://web/users/refresh.*"
+        - "http://web/users/change-password.*"
+        - "http://web/users/forgot-password.*"
+        - "http://web/refresh.*"
+      authentication:
+        method: json
+        parameters:
+          loginPageUrl: "http://web/users/login"
+          loginRequestUrl: "http://web/users/login"
+          loginRequestBody: '{"email":"{%username%}","password":"{%password%}"}'
+        verification:
+          method: response
+          loggedOutRegex: "401 Unauthorized"
+      # Tokens last 5 minutes; ZAP logs in again when it sees the logged-out response.
+      sessionManagement:
+        method: headers
+        parameters:
+          Authorization: "Bearer {%json:access_token%}"
+      users:
+        - name: admin
+          credentials:
+            username: "${TOOLSHOP_ADMIN_EMAIL}"
+            password: "${TOOLSHOP_ADMIN_PASSWORD}"
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: openapi
+    parameters:
+      apiFile: /zap/wrk/openapi.json
+      targetUrl: http://web
+      context: toolshop-api
+  - type: passiveScan-wait
+  # Mandatory check: the scan really is logged in. A 401 here ends the plan with an error.
+  - type: requestor
+    parameters:
+      user: admin
+    requests:
+      - url: http://web/users/me
+        method: GET
+        responseCode: 200
+  - type: activeScan
+    parameters:
+      context: toolshop-api
+      user: admin
+      maxScanDurationInMins: 12
+      maxRuleDurationInMins: 2
+      threadPerHost: 2
+  - type: passiveScan-wait
+  # Still logged in after the scan (so the token was renewed at least once on the way).
+  - type: requestor
+    parameters:
+      user: admin
+    requests:
+      - url: http://web/users/me
+        method: GET
+        responseCode: 200
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk
+      reportFile: api-scan
+  - type: report
+    parameters:
+      template: sarif-json
+      reportDir: /zap/wrk
+      reportFile: api-scan.sarif

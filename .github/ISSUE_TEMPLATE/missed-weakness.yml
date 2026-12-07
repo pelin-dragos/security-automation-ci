@@ -1,0 +1,14 @@
+name: Missed weakness
+description: Something the pipeline should have caught and did not
+labels: [gap]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What was missed, and where
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Which check you expected to catch it

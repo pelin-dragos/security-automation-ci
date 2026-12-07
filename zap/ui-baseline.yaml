@@ -1,0 +1,26 @@
+# ZAP automation plan: passive baseline of the Toolshop UI (no attack traffic is sent).
+# Runs inside the compose network; the only host it can name is `ui`.
+env:
+  contexts:
+    - name: toolshop-ui
+      urls: ["http://ui"]
+      includePaths: ["http://ui/.*"]
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: spider
+    parameters:
+      context: toolshop-ui
+      maxDuration: 2
+  - type: passiveScan-wait
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk
+      reportFile: ui-baseline
+  - type: report
+    parameters:
+      template: sarif-json
+      reportDir: /zap/wrk
+      reportFile: ui-baseline.sarif

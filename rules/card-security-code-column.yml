@@ -1,0 +1,15 @@
+rules:
+  - id: card-security-code-column
+    languages: [php]
+    severity: ERROR
+    message: >-
+      A database column for the card security code (CVV/CVC) is created. The code must not be
+      stored after the payment is authorised.
+    metadata:
+      lab-finding: F-04
+      category: security
+    patterns:
+      - pattern: $TABLE->$TYPE($COLUMN, ...)
+      - metavariable-regex:
+          metavariable: $COLUMN
+          regex: (?i)^["'](cvv2?|cvc2?|card_security_code|security_code)["']$

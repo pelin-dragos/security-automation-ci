@@ -1,0 +1,50 @@
+# Accepted findings. Each entry needs an owner, a reason and an expiry date (at most 180 days
+# ahead). An expired entry fails the gate. Match is by fingerprint, shown by `scripts/gate.py`.
+#
+# [[suppression]]
+# fingerprint = "0123456789abcdef"
+# owner = "pelin-dragos"
+# reason = "why this is not a risk here, in one or two sentences"
+# expires = 2027-03-01
+
+# Triage batch 1 (2026-12-06, decided by pelin-dragos).
+
+# docker/ui.Dockerfile in project 2 and in this project (rule DS-0002, runs as root).
+[[suppression]]
+fingerprint = "35a9d85edd032d2a"
+owner = "pelin-dragos"
+reason = "Test-harness image of a local, throwaway stack: it serves a static build on localhost and is never deployed or exposed. Running nginx as non-root needs its port and pid paths changed, with a risk of breaking the stack the UI tests depend on. Revisit at expiry."
+expires = 2027-06-01
+
+[[suppression]]
+fingerprint = "0d08fcce32ab116a"
+owner = "pelin-dragos"
+reason = "Same harness image as in project 2 (copied on purpose so each project starts on its own): local, throwaway, never deployed. Revisit at expiry."
+expires = 2027-06-01
+
+# metrics.py in project 1 (rule use-defused-xml-parse).
+[[suppression]]
+fingerprint = "fe16fed2345cb603"
+owner = "pelin-dragos"
+reason = "False positive in context: the parsed file is the JUnit report our own test runner has just written on the same machine, so no outside party can supply it and entity-expansion attacks do not apply. The rule is right in general; it does not apply to this input."
+expires = 2027-06-01
+
+# Compose files of our own projects (rule database-default-root-password); decided 2026-12-06.
+
+[[suppression]]
+fingerprint = "48c4678cb128c0ac"
+owner = "pelin-dragos"
+reason = "Local, throwaway test database: the compose file does not publish port 3306, so the database is reachable only from containers of the same stack; the password is the one the upstream application expects and holds only seeded demo data. Revisit at expiry. (project 1)"
+expires = 2027-06-01
+
+[[suppression]]
+fingerprint = "55f260d3905f3225"
+owner = "pelin-dragos"
+reason = "Local, throwaway test database: the compose file does not publish port 3306, so the database is reachable only from containers of the same stack; the password is the one the upstream application expects and holds only seeded demo data. Revisit at expiry. (project 2)"
+expires = 2027-06-01
+
+[[suppression]]
+fingerprint = "39f6c25f558f3458"
+owner = "pelin-dragos"
+reason = "Local, throwaway test database: the compose file does not publish port 3306, so the database is reachable only from containers of the same stack; the password is the one the upstream application expects and holds only seeded demo data. Revisit at expiry. (project 3)"
+expires = 2027-06-01

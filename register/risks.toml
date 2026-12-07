@@ -1,0 +1,39 @@
+# Risk scenarios of the GRC lab (GRC-01, kept in CISO Assistant), copied by ID and title so that
+# findings here can point at them. "none" means: no scenario covers this yet (a gap to report).
+
+[R-01]
+title = "Token forgery with a public JWT secret"
+[R-02]
+title = "Card data with CVV in plain text"
+[R-03]
+title = "Database default root account"
+[R-04]
+title = "Other customers' invoices"
+[R-05]
+title = "Catalogue writes without login"
+[R-06]
+title = "Other users' messages and favourites"
+[R-07]
+title = "Cart read or changed by id"
+[R-08]
+title = "Stack traces and errors"
+[R-09]
+title = "Account enumeration and guessing"
+[R-10]
+title = "No backup or restore"
+[R-11]
+title = "Undetected attacks"
+[R-12]
+title = "Vulnerable dependencies and images"
+[R-13]
+title = "Unreviewed code changes"
+[R-14]
+title = "Invalid orders"
+[R-15]
+title = "Slow or failing features"
+[R-16]
+title = "Invalid input accepted"
+[R-17]
+title = "Excess personal data kept"
+[R-18]
+title = "Single person, no continuity"

@@ -1,0 +1,117 @@
+# Maps a finding to its control(s), risk scenario and origin. The FIRST rule that matches wins,
+# so specific rules come before general ones. A rule matches when every key it has matches:
+#   rule_id  regular expression searched in the rule id
+#   kind     sast | dependency | config | secret | dast
+#   target   exact target name
+# `origin` is "application" (default) or "harness" (our own test stack, not the application).
+# The register check fails when a finding of severity low or above matches no rule.
+
+[[rule]]
+label = "Secret value committed to the repository"
+rule_id = "tracked-env-secret"
+controls = ["5.17", "8.24"]
+risk = "R-01"
+
+[[rule]]
+label = "Card security code stored"
+rule_id = "card-security-code-column"
+controls = ["8.10", "8.28"]
+risk = "R-02"
+
+[[rule]]
+label = "Database exposed with a default root password"
+rule_id = "database-port-published|database-default-root-password"
+controls = ["8.9", "5.17"]
+risk = "R-03"
+
+[[rule]]
+label = "Vulnerable dependency"
+kind = "dependency"
+controls = ["8.8"]
+risk = "R-12"
+
+[[rule]]
+label = "Unsafe expression in a pipeline"
+rule_id = "run-shell-injection|github-actions"
+controls = ["8.28", "8.32"]
+risk = "R-13"
+
+[[rule]]
+label = "Dependency update policy too permissive"
+rule_id = "dependabot-missing-cooldown|npm-missing-minimum-release-age"
+controls = ["5.21", "8.8"]
+risk = "R-12"
+
+[[rule]]
+label = "Container image configuration"
+rule_id = "^DS-\\d+$"
+controls = ["8.9"]
+risk = "none"
+
+[[rule]]
+label = "Standard XML parser on input we produce ourselves"
+rule_id = "use-defused-xml"
+controls = ["8.28"]
+risk = "none"
+
+[[rule]]
+label = "Test password hash in a seeding factory"
+rule_id = "detected-bcrypt-hash"
+controls = ["5.17"]
+risk = "none"
+
+[[rule]]
+label = "Angular sanitiser bypassed"
+rule_id = "bypasssecuritytrust"
+controls = ["8.28"]
+risk = "none"
+
+[[rule]]
+label = "Missing or revealing HTTP header (UI server)"
+target = "sut-ui-dast"
+rule_id = "^(10020|10021|10036|10038|10063|90004)$"
+controls = ["8.9"]
+risk = "none"
+origin = "harness"
+
+[[rule]]
+label = "Web server version with known vulnerabilities"
+target = "sut-ui-dast"
+rule_id = "^20020$"
+controls = ["8.8"]
+risk = "R-12"
+origin = "harness"
+
+[[rule]]
+label = "Vulnerable JavaScript library"
+rule_id = "^10003$"
+controls = ["8.8"]
+risk = "R-12"
+
+[[rule]]
+label = "Error detail disclosed to the client"
+# 30002 is reported by ZAP as "format string error". Reproduced by hand: the format characters are
+# stored and echoed literally (no format string flaw); a path ending in a newline does answer 500
+# with the exception class and server file path, so it belongs to this class.
+rule_id = "^(90022|100000|30002)$"
+controls = ["8.28"]
+risk = "R-08"
+
+[[rule]]
+label = "Missing or permissive HTTP header (API)"
+rule_id = "^(10021|10098|10020|10038|10063|90004)$"
+controls = ["8.9"]
+risk = "none"
+
+[[rule]]
+label = "No TLS on the local test stack"
+rule_id = "^10106$"
+controls = ["8.24"]
+risk = "none"
+origin = "harness"
+
+[[rule]]
+label = "Timestamp or comment disclosure"
+rule_id = "^(10096|10027)$"
+controls = ["8.28"]
+risk = "none"

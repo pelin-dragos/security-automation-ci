@@ -1,0 +1,59 @@
+# Triage decisions. A verdict is a judgement about one finding, with the reason in `note`.
+# Verdicts: real-fix-planned | accepted-risk | false-positive-in-context.
+# The last two must also have a suppression (policy/suppressions.toml): the suppression is what
+# the gate reads, this file is what the register and the metrics read.
+
+[[triage]]
+fingerprint = "35a9d85edd032d2a"
+verdict = "accepted-risk"
+note = "Project 2 harness image runs nginx as root; local and throwaway."
+
+[[triage]]
+fingerprint = "0d08fcce32ab116a"
+verdict = "accepted-risk"
+note = "Project 3 copy of the same harness image."
+
+[[triage]]
+fingerprint = "fe16fed2345cb603"
+verdict = "false-positive-in-context"
+note = "Project 1 parses the JUnit file its own runner wrote."
+
+[[triage]]
+fingerprint = "c00b8aaf68a9d7a8"
+verdict = "real-fix-planned"
+note = "Project 1 Dependabot configuration without a cooldown; small pull request planned."
+
+[[triage]]
+fingerprint = "eca83ebd3430979d"
+verdict = "real-fix-planned"
+note = "Project 1 Dependabot configuration without a cooldown (second ecosystem entry)."
+
+[[triage]]
+fingerprint = "331927ae7dd697af"
+verdict = "real-fix-planned"
+note = "Project 2 Dependabot configuration without a cooldown; small pull request planned."
+
+[[triage]]
+fingerprint = "ffb505a115686f2b"
+verdict = "real-fix-planned"
+note = "Project 2 Dependabot configuration without a cooldown (second ecosystem entry)."
+
+[[triage]]
+fingerprint = "c1413800e840f522"
+verdict = "real-fix-planned"
+note = "Project 2 .npmrc has no minimum release age for new packages; same pull request."
+
+[[triage]]
+fingerprint = "48c4678cb128c0ac"
+verdict = "accepted-risk"
+note = "Project 1 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed)."
+
+[[triage]]
+fingerprint = "55f260d3905f3225"
+verdict = "accepted-risk"
+note = "Project 2 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed)."
+
+[[triage]]
+fingerprint = "39f6c25f558f3458"
+verdict = "accepted-risk"
+note = "Project 3 compose file: default database password in a local stack that does not publish the port (same class as lab finding F-03, but not exposed)."

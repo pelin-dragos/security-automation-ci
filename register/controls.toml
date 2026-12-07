@@ -1,0 +1,36 @@
+# Controls of ISO/IEC 27001:2022 Annex A that findings are mapped to.
+# Only the control NUMBER is the standard's; every title below is our own wording, on purpose:
+# the text of the standard is paid material and is never copied into this repository.
+
+["5.17"]
+title = "Handling of passwords, keys and tokens"
+
+["5.21"]
+title = "Security of the software supply chain"
+
+["8.2"]
+title = "Rights of administrators and other privileged users"
+
+["8.3"]
+title = "Limiting who can read or change information"
+
+["8.5"]
+title = "Secure sign-in and account recovery"
+
+["8.8"]
+title = "Finding and fixing technical vulnerabilities"
+
+["8.9"]
+title = "Secure configuration of systems and services"
+
+["8.10"]
+title = "Deleting information that is no longer needed"
+
+["8.24"]
+title = "Use of cryptography and key handling"
+
+["8.28"]
+title = "Secure coding"
+
+["8.32"]
+title = "Controlled changes to systems and pipelines"

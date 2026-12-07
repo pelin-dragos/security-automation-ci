@@ -1,0 +1,21 @@
+# What blocks a pull request and what only warns. Severities: info, low, medium, high, critical.
+# Decision record: docs/adr/0001-two-policies.md. The reasons are here too, so the numbers are not magic.
+
+[sut]
+# The application under test is deliberately weak and frozen upstream, so its findings are
+# compared with a committed baseline: anything NEW at or above this severity blocks. Info
+# findings (for example "suspicious comment") are never tracked, they would only be noise.
+ignore_below = "low"
+
+[own]
+# Our own code is held to a stricter rule: a new finding at or above `block_at` blocks.
+block_at = "high"
+# At or above `warn_at` the pull request is annotated but may merge.
+warn_at = "medium"
+# A dependency finding that has no fixed version cannot be fixed by the author, so it warns
+# instead of blocking (otherwise a pull request is blocked by something nobody can change).
+dependency_block_needs_fix = true
+
+[suppressions]
+# A suppression expires. Longer than this horizon is refused, so "accepted" cannot mean "forever".
+max_days = 180
