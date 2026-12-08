@@ -25,7 +25,7 @@ Answer one question on every change: **did this make things worse?** and keep an
 |---|---|---|
 | Pull request | unit checks, static scans in parallel, gate | fast enough that nobody wants to bypass it |
 | Push to `main` | the same, dynamic scans (API capped at 12 minutes), retest, register, publishing | evidence for what was merged |
-| Nightly and on demand | the same with the API scan run to its end (about 45 minutes) | a time cap makes coverage depend on machine speed: 5 alert types under the cap on a developer machine, 8 without it; a GitHub runner reached all 8 within the cap |
+| Nightly and on demand | the same with the API scan run to its end (about 45 minutes on a developer machine, 12 on a GitHub runner) | a time cap makes coverage depend on machine speed: 5 alert types under the cap on a developer machine, 8 without it; a GitHub runner reached all 8 within the cap |
 
 If a scan job does not finish successfully, the gate still judges the results it left, and the summary never says PASSED: it says INCOMPLETE, or FAILED when something blocks.
 

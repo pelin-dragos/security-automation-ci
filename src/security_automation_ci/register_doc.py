@@ -202,7 +202,8 @@ def metrics_doc(
         "",
         "- pull request (checks and static scans in parallel, then the gate): about 1.5 minutes;",
         "- push to `main` (the same, then dynamic scans, retest and publishing): about 19 minutes;",
-        "- nightly run with the API scan to its end: not measured yet.",
+        "- nightly run with the API scan to its end: about 19 minutes, the scan itself 12 "
+        "(one run, 2026-12-08).",
         "",
     ]
     return "\n".join(lines) + "\n"

@@ -115,7 +115,7 @@ jobs:
 
   dynamic:
     name: Dynamic scans, retest and register
-    # Heavy (about 25 minutes on push, an hour nightly): never on pull requests.
+    # Heavy (about 19 minutes on push and nightly on a GitHub runner): never on pull requests.
     if: github.event_name != 'pull_request'
     needs: [scan]
     runs-on: ubuntu-latest
