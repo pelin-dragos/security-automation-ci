@@ -171,6 +171,24 @@ def test_the_summary_says_passed_when_nothing_blocks_and_truncates_long_tables()
     assert "… 5 more" in text
 
 
+def test_an_incomplete_run_never_says_passed() -> None:
+    from security_automation_ci.gate import evaluate
+
+    policy = Policy.load(POLICY_FILE)
+    clean = evaluate(Results(), policy, [], [], today=TODAY, own_targets=frozenset())
+    blocked = evaluate(
+        Results(findings=[make_finding(fingerprint="zzz")]),
+        policy,
+        [],
+        [],
+        today=TODAY,
+        own_targets=frozenset(),
+    )
+
+    assert summary(clean, [], incomplete=True).startswith("# Security gate: INCOMPLETE")
+    assert summary(blocked, [], incomplete=True).startswith("# Security gate: FAILED")
+
+
 def test_a_dynamic_baseline_only_grows_on_update_because_absence_proves_nothing() -> None:
     old = entry_of(make_finding(target="sut-api-dast", tool="zap", fingerprint="old"))
     findings = [make_finding(target="sut-api-dast", tool="zap", fingerprint="new")]

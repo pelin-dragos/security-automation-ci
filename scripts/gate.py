@@ -1,12 +1,13 @@
 """Apply the security policy to the latest scan results.
 
-Usage: python scripts/gate.py [--update-baseline] [--today YYYY-MM-DD]
+Usage: python scripts/gate.py [--update-baseline] [--incomplete] [--today YYYY-MM-DD]
 
 Reads reports/static/findings.json and reports/dynamic/*.findings.json (whichever exist), the
 policy in policy/, and prints a summary. Exit code 1 when something blocks.
 
   --update-baseline   rewrite policy/baseline.json from this session's findings of the
                       application under test; review the diff before committing it
+  --incomplete        a scan did not finish successfully: never report PASSED (CI passes this)
 """
 
 from __future__ import annotations
@@ -29,6 +30,7 @@ REPORTS = ROOT / "reports"
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--update-baseline", action="store_true")
+    parser.add_argument("--incomplete", action="store_true")
     parser.add_argument("--today", type=date.fromisoformat, default=date.today())
     args = parser.parse_args()
 
@@ -57,11 +59,11 @@ def main() -> int:
     result = evaluate(
         results, policy, baseline, suppressions, today=args.today, own_targets=OWN_TARGETS
     )
-    text = summary(result, problems)
+    text = summary(result, problems, incomplete=args.incomplete)
     (REPORTS / "gate").mkdir(parents=True, exist_ok=True)
     (REPORTS / "gate" / "summary.md").write_text(text, encoding="utf-8")
     print(text)
-    return 0 if result.passed and not problems else 1
+    return 0 if result.passed and not problems and not args.incomplete else 1
 
 
 if __name__ == "__main__":

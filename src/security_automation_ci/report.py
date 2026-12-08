@@ -27,10 +27,15 @@ def _table(verdicts: list[Verdict]) -> list[str]:
     return lines
 
 
-def summary(result: GateResult, problems: list[str]) -> str:
+def summary(result: GateResult, problems: list[str], *, incomplete: bool = False) -> str:
+    """`incomplete`: a scan did not finish successfully, so a clean result proves nothing."""
     counts = {outcome: len(result.of(outcome)) for outcome in Outcome}
-    status = "PASSED" if result.passed and not problems else "FAILED"
+    status = "INCOMPLETE" if incomplete else "PASSED"
+    if not result.passed or problems:
+        status = "FAILED"
     lines = [f"# Security gate: {status}", ""]
+    if incomplete:
+        lines += ["A scan did not finish successfully, so this does not cover everything.", ""]
     lines.append(" · ".join(f"{outcome.value}: {count}" for outcome, count in counts.items()))
     if problems:
         lines += ["", "## Configuration problems", *[f"- {p}" for p in problems]]
