@@ -98,6 +98,17 @@ controls = ["8.28"]
 risk = "R-08"
 
 [[rule]]
+label = "SQL injection alert, not confirmed"
+# 40018 appeared in one of three runs on the same code (GitHub runner, push to main) and not in the
+# uncapped nightly run or in a local run. ZAP's raw report is not kept, so its evidence is lost.
+# Replayed by hand on the local stack: quotes, boolean conditions and SLEEP(5) in the message form
+# and in the message id are stored or answered without any change in behaviour, and the code uses
+# bound parameters only. Kept as a known alert of the application until it shows up with evidence.
+rule_id = "^40018$"
+controls = ["8.28"]
+risk = "none"
+
+[[rule]]
 label = "Missing or permissive HTTP header (API)"
 rule_id = "^(10021|10098|10020|10038|10063|90004)$"
 controls = ["8.9"]
