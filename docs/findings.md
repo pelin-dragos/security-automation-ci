@@ -30,7 +30,7 @@ The GRC lab marked all six *resolved*, on its own modified copy of the applicati
 
 ## 3. Findings of the application under test, by class
 
-163 findings are in the baseline, grouped by class, with the control and risk each class maps to. `harness` marks findings caused by our own test stack, not by the application.
+164 findings are in the baseline, grouped by class, with the control and risk each class maps to. `harness` marks findings caused by our own test stack, not by the application.
 
 | Class | Origin | Count | Worst severity | Control | Risk |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ The GRC lab marked all six *resolved*, on its own modified copy of the applicati
 | Test password hash in a seeding factory | application | 1 | high | 5.17 Handling of passwords, keys and tokens | no scenario yet (gap) |
 | Card security code stored | application | 1 | high | 8.10 Deleting information that is no longer needed; 8.28 Secure coding | R-02 Card data with CVV in plain text |
 | Angular sanitiser bypassed | application | 1 | medium | 8.28 Secure coding | no scenario yet (gap) |
+| SQL injection alert, not confirmed | application | 1 | high | 8.28 Secure coding | no scenario yet (gap) |
 | No TLS on the local test stack | harness | 1 | medium | 8.24 Use of cryptography and key handling | no scenario yet (gap) |
 | Vulnerable JavaScript library | application | 1 | high | 8.8 Finding and fixing technical vulnerabilities | R-12 Vulnerable dependencies and images |
 | Web server version with known vulnerabilities | harness | 1 | high | 8.8 Finding and fixing technical vulnerabilities | R-12 Vulnerable dependencies and images |
@@ -54,6 +55,7 @@ Finding classes that no lab risk scenario describes (candidates for new scenario
 
 - Angular sanitiser bypassed
 - Missing or permissive HTTP header (API)
+- SQL injection alert, not confirmed
 - Test password hash in a seeding factory
 - Timestamp or comment disclosure
 

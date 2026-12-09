@@ -5,8 +5,8 @@ Usage: python scripts/dast.py {api|ui} [--reuse] [--full]
   api  authenticated active scan of the API from its OpenAPI document (about 13 minutes)
   ui   passive baseline of the UI (about 1 minute)
 
---full lets the API active scan run to its end (about 45 minutes) instead of stopping at the
-12-minute cap of the plan. The nightly job uses it: the capped scan misses alert types.
+--full lets the API active scan run to its end (12 to 45 minutes, by machine) instead of stopping
+at the 12-minute cap of the plan. The nightly job uses it: the capped scan misses alert types.
 
 The stack must be running (`python scripts/toolshop.py up`). The API scan starts from freshly
 seeded data and attacks a copy nobody cares about. Exit code 0 only when ZAP's own plan

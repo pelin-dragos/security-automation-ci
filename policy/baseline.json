@@ -752,6 +752,14 @@
   "path": "invoices/ZAP%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%25n%25s%0A/download-pdf"
  },
  {
+  "fingerprint": "8ef4edd2b59479fa",
+  "target": "sut-api-dast",
+  "tool": "zap",
+  "rule_id": "40018",
+  "severity": 3,
+  "path": "messages"
+ },
+ {
   "fingerprint": "e0f3438c8e708f7d",
   "target": "sut-api-dast",
   "tool": "zap",

@@ -90,8 +90,8 @@ def run_tool(tool: str, target: Target) -> Path:
 def uncapped(plan_text: str, minutes: int = 90) -> str:
     """The same plan with the active scan's cap raised so far that it ends by itself.
 
-    Measured: the scan completes in about 45 minutes. The remaining cap is only a backstop
-    against a scan that never ends.
+    Measured: it completes in about 45 minutes on a developer machine, 12 on a GitHub runner.
+    The remaining cap is only a backstop against a scan that never ends.
     """
     text, changed = re.subn(r"maxScanDurationInMins: \d+", f"maxScanDurationInMins: {minutes}",
                             plan_text)  # fmt: skip
