@@ -112,6 +112,22 @@
   "path": "composer.lock"
  },
  {
+  "fingerprint": "eb9f8530f90e97e9",
+  "target": "sut-api",
+  "tool": "trivy",
+  "rule_id": "CVE-2026-140253",
+  "severity": 2,
+  "path": "composer.lock"
+ },
+ {
+  "fingerprint": "e442e3d9d8e912d1",
+  "target": "sut-api",
+  "tool": "trivy",
+  "rule_id": "CVE-2026-141398",
+  "severity": 2,
+  "path": "composer.lock"
+ },
+ {
   "fingerprint": "cff18c0c2c727549",
   "target": "sut-api",
   "tool": "trivy",
