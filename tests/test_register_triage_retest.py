@@ -240,6 +240,39 @@ def test_the_register_and_metrics_documents_render_from_a_small_session(register
     assert "baseline size: 1".lower() in metrics.lower()
 
 
+def test_a_baselined_finding_the_run_did_not_report_is_listed_and_the_count_adds_up(
+    register: Register,
+) -> None:
+    policy = Policy.load(ROOT / "policy" / "policy.toml")
+    seen = make_finding(kind=Kind.DEPENDENCY, fingerprint="seen")
+    # The same dynamic alert on two URLs: one baseline entry, counted once.
+    alert = make_finding(
+        target="sut-api-dast", tool="zap", rule_id="10038", kind=Kind.DAST, fingerprint="alert"
+    )
+    gone = make_finding(
+        target="sut-api-dast", tool="zap", rule_id="40018", kind=Kind.DAST, fingerprint="gone"
+    )
+    results = Results(
+        runs=[("sut-api", "trivy"), ("sut-api-dast", "zap")],
+        findings=[seen, alert, alert.model_copy(update={"path": "other"})],
+        seconds={},
+    )
+    baseline = [entry_of(seen), entry_of(alert), entry_of(gone)]
+    own = frozenset({"project-1"})
+    gate = evaluate(results, policy, baseline, [], today=TODAY, own_targets=own)
+    retests = [Retest(f"F-0{i}", "t", "m", Status.PRESENT, "e") for i in range(1, 7)]
+
+    text = findings_register(register, results, baseline, [], [], retests, own, gate)
+
+    assert "3 findings are in the baseline. 2 were reported in this run" in text
+    assert "1 was not reported and is listed after the table" in text
+    assert "| 40018 | zap | sut-api-dast | high |" in text
+    section = text.split("## 3.")[1].split("## 4.")[0]
+    rows = [r for r in section.splitlines() if r.startswith("| ") and "| Origin |" not in r]
+    counts = [int(r.split("|")[3]) for r in rows if r.split("|")[3].strip().isdigit()]
+    assert sum(counts) == 2
+
+
 def test_load_session_merges_the_static_and_dynamic_files(tmp_path: Path) -> None:
     (tmp_path / "static").mkdir()
     (tmp_path / "dynamic").mkdir()

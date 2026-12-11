@@ -30,7 +30,7 @@ The GRC lab marked all six *resolved*, on its own modified copy of the applicati
 
 ## 3. Findings of the application under test, by class
 
-166 findings are in the baseline, grouped by class, with the control and risk each class maps to. `harness` marks findings caused by our own test stack, not by the application.
+166 findings are in the baseline. 165 were reported in this run and are grouped below by class, with the control and risk each class maps to; 1 was not reported and is listed after the table. `harness` marks findings caused by our own test stack, not by the application.
 
 | Class | Origin | Count | Worst severity | Control | Risk |
 |---|---|---|---|---|---|
@@ -47,6 +47,12 @@ The GRC lab marked all six *resolved*, on its own modified copy of the applicati
 | Vulnerable JavaScript library | application | 1 | high | 8.8 Finding and fixing technical vulnerabilities | R-12 Vulnerable dependencies and images |
 | Web server version with known vulnerabilities | harness | 1 | high | 8.8 Finding and fixing technical vulnerabilities | R-12 Vulnerable dependencies and images |
 | Timestamp or comment disclosure | application | 1 | low | 8.28 Secure coding | no scenario yet (gap) |
+
+Baselined but not reported in this run. They stay in the baseline: a dynamic alert that does not appear is not proof of a fix, and a static one that disappears blocks the gate until the baseline is reviewed.
+
+| Not reported | Tool | Target | Severity |
+|---|---|---|---|
+| 40018 | zap | sut-api-dast | high |
 
 ## 4. Gaps in the risk register
 

@@ -90,19 +90,37 @@ def findings_register(
             f"{f.severity.name.lower()} | {controls} | {verdict} | {owner} |"
         )
 
+    # The table counts baselined findings that this run reported, once per fingerprint (a
+    # dynamic alert seen on several URLs is one baseline entry). A baseline entry that the
+    # run did not report cannot be classified, since the rules need the finding itself: it
+    # is listed after the table, so that the count in the sentence still adds up.
+    in_baseline = {e.fingerprint for e in baseline}
+    reported: dict[str, Finding] = {}
+    for f in results.findings:
+        if f.fingerprint in in_baseline and f.target not in own_targets:
+            reported.setdefault(f.fingerprint, f)
+    not_reported = sorted(
+        (e for e in baseline if e.fingerprint not in reported),
+        key=lambda e: (e.target, e.tool, e.rule_id, e.fingerprint),
+    )
+    absent = (
+        f"; {len(not_reported)} {'was' if len(not_reported) == 1 else 'were'} not reported and "
+        f"{'is' if len(not_reported) == 1 else 'are'} listed after the table"
+        if not_reported
+        else ""
+    )
+
     lines += ["", "## 3. Findings of the application under test, by class", ""]
     lines += [
-        f"{len(baseline)} findings are in the baseline, grouped by class, with the control "
-        "and risk each class maps to. `harness` marks findings caused by our own test stack, "
-        "not by the application.",
+        f"{len(baseline)} findings are in the baseline. {len(reported)} were reported in this run "
+        f"and are grouped below by class, with the control and risk each class maps to{absent}. "
+        "`harness` marks findings caused by our own test stack, not by the application.",
         "",
         "| Class | Origin | Count | Worst severity | Control | Risk |",
         "|---|---|---|---|---|---|",
     ]
     classes: dict[tuple[str, str, tuple[str, ...], str], list[Finding]] = defaultdict(list)
-    for f in results.findings:
-        if f.target in own_targets or f.severity < Severity.LOW:
-            continue
+    for f in reported.values():
         c = register.classify(f)
         if c:
             classes[(c.label, c.origin, c.controls, c.risk)].append(f)
@@ -114,6 +132,21 @@ def findings_register(
             f"| {label} | {origin} | {len(items)} | {worst} | {_controls(register, numbers)} | "
             f"{_risk(register, risk)} |"
         )
+
+    if not_reported:
+        lines += [
+            "",
+            "Baselined but not reported in this run. They stay in the baseline: a dynamic alert "
+            "that does not appear is not proof of a fix, and a static one that disappears blocks "
+            "the gate until the baseline is reviewed.",
+            "",
+            "| Not reported | Tool | Target | Severity |",
+            "|---|---|---|---|",
+            *[
+                f"| {e.rule_id} | {e.tool} | {e.target} | {e.severity.name.lower()} |"
+                for e in not_reported
+            ],
+        ]
 
     gaps = sorted(  # a weakness of our own harness is not a missing risk scenario
         {label for (label, origin, _, risk) in classes if risk == "none" and origin != "harness"}
